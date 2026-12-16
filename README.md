@@ -4,7 +4,7 @@ Tableau assignments completed during my Data Analytics training at ExcelR, built
 
 **Tools:** Tableau, calculated fields, LOD expressions, parameters, sets, dashboard actions
 
-![Superstore Dashboard](screenshots/superstore_dashboard.png)
+![Superstore Dashboard](superstore_dashboard.png)
 
 ## Assignments
 
@@ -19,9 +19,8 @@ Tableau assignments completed during my Data Analytics training at ExcelR, built
 | 7 | Dashboard | Interactive dashboard with a "Metric" parameter (Sales, Profit, # Orders), Profit Margin and Return Rate KPIs, state map, sales trend, Top 5 products and a category filter action |
 
 ## Files
-- `workbooks/Superstore_Assignments_1-7.twbx` : single workbook with Assignments 1, 3, 4, 5, 6 and 7 (open in Tableau Public or Tableau Desktop)
-- `workbooks/Netflix_Assignment_2.twbx` : Assignment 2
-- `screenshots/` : dashboard preview
-
+- `Superstore_Assignments_1-7.twbx` : single workbook with Assignments 1, 3, 4, 5, 6 and 7 (open in Tableau Public or Tableau Desktop)
+- `Netflix_Assignment_2.twbx` : Assignment 2
+- `superstore_dashboard.png` : dashboard preview
 ## Author
 Samala Sahithya, B.Tech ECE (2027). Aspiring Data Analyst.
